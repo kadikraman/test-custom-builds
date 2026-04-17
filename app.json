@@ -37,6 +37,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b7199f44-a17d-4219-9e9b-5735556079a3"
+      }
+    },
+    "owner": "expokadi"
   }
 }
