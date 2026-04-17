@@ -1,0 +1,6 @@
+build:
+  name: "Build"
+  steps:
+    - eas/checkout
+
+    - eas/install_node_modules

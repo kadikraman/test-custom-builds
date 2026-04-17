@@ -7,6 +7,11 @@
     "custom-build": {
       "developmentClient": true,
       "distribution": "internal",
+      "corepack": true,
+      "config": "build.yml",
+      "android": {
+        "image": "latest"
+      },
       "ios": {
         "simulator": true
       }
